@@ -11,6 +11,8 @@ student_name = input("Enter student name: ")
 
 total_classes = int(input("Enter total number of classes held: "))
 attended_classes = int(input("Enter number of classes attended: "))
+student_course = int(input("Enter your course: "))
+
 
 
 if total_classes <= 0:
